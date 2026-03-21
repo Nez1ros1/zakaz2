@@ -14,7 +14,7 @@ from aiogram.enums import ParseMode
 # --- КОНФИГУРАЦИЯ ---
 API_TOKEN = '8735719484:AAFgDaKASKFyeNlmPapWB-WnxrQMqPbVMAc'
 BOT_USERNAME = "@FunpayRobots_bot"
-MANAGER = "@NFToutbid"
+MANAGER = "@funpay_robots"
 
 # Ссылки
 REVIEWS_URL = "https://otzovik.com/reviews/funpay_ru-birzha_igrovih_cennostey/"
